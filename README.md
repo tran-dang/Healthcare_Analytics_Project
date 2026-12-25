@@ -76,7 +76,7 @@ Key Findings:
   <details>
     <summary>Detailed Information</summary>
     
-    - *Accident & Emergency* saw a 100% increase in patients, rising from 0 to 1,111.
+    - *Accident & Emergency* saw a 100% increase in patients, rising from 10 to 1,111.
     - *Paed Cardiology* had a 31.82% decrease, dropping from 5,166 to 3,522.
     - *Paed Orthopaedic*'s wait list increased by 2.10%, from 4,962 to 5,066.
     - *Paediatric Dermatology*'s wait list grew by 6.01%, from 4,837 to 5,128.
