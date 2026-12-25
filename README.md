@@ -85,7 +85,7 @@ Key Findings:
 
 - #### Age Profile
   - Patients aged 16-64 made up 9.38% of the wait list for the 18+ months time band.
-  - The 16-64 age group had the highest average wait list at 73.44, followed by 0-15, 0-15, and 65+.
+  - The 16-64 age group had the highest average wait list at 73.44, followed by 0-15, 16-64, and 65+.
 
 ## Recommendations
 <!-- This content will not appear in the rendered Markdown 
